@@ -1,0 +1,39 @@
+
+    body {
+      background: linear-gradient(135deg, #1a1a1a, #3a3a3a);
+      color: white;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding-top: 70px;
+    }
+
+    h1 {
+      font-size: 32px;
+      margin-bottom: 20px;
+      text-shadow: 0 0 10px #000;
+    }
+
+    #player {
+      width: 80%;
+      margin-top: 20px;
+      filter: drop-shadow(0 0 5px black);
+    }
+
+    .botao {
+      background: #ff4747;
+      color: white;
+      padding: 15px 25px;
+      font-size: 20px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: 0.3s;
+      margin-top: 20px;
+      box-shadow: 0 0 15px rgba(255,0,0,0.5);
+    }
+
+    .botao:hover {
+      background: #e63a3a;
+      transform: scale(1.05);
+    }
+  
